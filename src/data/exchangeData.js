@@ -2,7 +2,7 @@
  * CompareFee - Exchange Fee Data
  *
  * ⚠️  AUTO-GENERATED FILE — Do not edit manually!
- *     Last updated: 2026-12-05T21:47:17.497Z
+ *     Last updated: 2026-12-06T03:03:30.720Z
  *     Run 'node scripts/collect.js' to refresh.
  */
 
@@ -2160,7 +2160,7 @@ export const exchanges = [
         }
       ]
     },
-    "depositUSDTRate": 4.308
+    "depositUSDTRate": 4.37
   },
   {
     "id": "lbank",
