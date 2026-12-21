@@ -2,7 +2,7 @@
  * CompareFee - Exchange Fee Data
  *
  * ⚠️  AUTO-GENERATED FILE — Do not edit manually!
- *     Last updated: 2026-12-20T23:10:41.255Z
+ *     Last updated: 2026-12-21T04:44:07.774Z
  *     Run 'node scripts/collect.js' to refresh.
  */
 
